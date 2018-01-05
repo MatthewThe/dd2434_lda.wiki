@@ -1,1 +1,9 @@
 Welcome to the dd2434_lda wiki!
+
+### Group Meetings: 
+
+1. Jan 4, Thursday. We divided tasks for Week 1 and set the deadline to Jan 10, Wednesday. 
+* Emir: Preprocess the data (divide them into train and test sets) and write a parser for the datasets which returns a numpy matrix.
+* Ioannis & Taner: Write the skeleton of the functions.
+* Hazal & Matthew: Implement the Unigram Model
+2. Upcoming Meeting: Jan 10, Wednesday.

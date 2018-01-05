@@ -1,5 +1,8 @@
 Welcome to the dd2434_lda wiki!
 
+### Report
+Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for Latex document. 
+
 ### Group Meetings: 
 
 1. Jan 4, Thursday. We divided tasks for Week 1 and set the deadline to Jan 10, Wednesday. 

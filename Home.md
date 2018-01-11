@@ -9,4 +9,5 @@ Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for 
 * Emir: Preprocess the data (divide them into train and test sets) and write a parser for the datasets which returns a numpy matrix.
 * Ioannis & Taner: Write the skeleton of the functions.
 * Hazal & Matthew: Implement the Unigram Model
-2. Upcoming Meeting: Jan 10, Wednesday.
+2. Jan 11, Thursday. 
+3. Upcoming Meeting: Jan 12, Friday.

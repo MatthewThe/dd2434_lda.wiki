@@ -4,3 +4,6 @@
 ### Jan 5 - Meeting w/ Matthew
 * We looked at Unigram Model and discussed how to implement it. 
 * We planned to have another meeting on 8th of January, Monday.
+### Jan 11 - Group Meeting No.2
+* We talked about what to do in the project and determined key points with high priority. 
+* My part is to derive likelihood function and the update equations for the smoothed LDA until the meeting on Jan 12. 

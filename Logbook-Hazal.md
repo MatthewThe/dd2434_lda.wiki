@@ -7,3 +7,6 @@
 ### Jan 11 - Group Meeting No.2
 * We talked about what to do in the project and determined key points with high priority. 
 * My part is to derive likelihood function and the update equations for the smoothed LDA until the meeting on Jan 12. 
+### Jan 12 - Group Meeting No.3
+* We talked about the derivations I made so far. 
+* We divided the tasks for the next meeting. My part is to finish derivations with Emir.

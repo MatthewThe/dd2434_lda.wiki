@@ -9,5 +9,8 @@ Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for 
 * Emir: Preprocess the data (divide them into train and test sets) and write a parser for the datasets which returns a numpy matrix.
 * Ioannis & Taner: Write the skeleton of the functions.
 * Hazal & Matthew: Implement the Unigram Model
-2. Jan 11, Thursday. 
-3. Upcoming Meeting: Jan 12, Friday.
+2. Jan 11, Thursday. We talked about the model and how to add the smoothing parameter. Decided to have a meeting on Jan 12 as well (Hazal will try to derive the update equations for the smoothed version).
+3. Jan 12, Friday. Talked about derivations. Divided tasks to Monday:
+* Emir & Hazal: Finish derivations and make sure they are correct.
+* Ioannis & Taner: Write detailed pseudo-codes (almost like the real code)
+4. Upcoming Meeting: Jan 15, Friday.

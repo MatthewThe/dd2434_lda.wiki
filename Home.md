@@ -16,7 +16,7 @@ Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for 
 4. Jan 15, Monday. We discussed the update equations and the pseudo-codes. We divided the following tasks (deadline is ):
 * Emir: Parsing the dataset based on topic labels. 
 * Ioannis: Skeleteon of the functions with dummy things inside and make sure that it will run. :D 
-* Hazal: Coding E-step.
-* Matthew: Coding M-step (polygamma function in scipy).
+* Hazal: Coding M-step (polygamma function in scipy). 
+* Matthew: Coding E-step.
 * Taner: SVM-classification code and plot preparation.
 5. Upcoming Meeting: Jan 17, Wednesday 15:00.

@@ -19,4 +19,9 @@ Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for 
 * Hazal: Coding M-step (polygamma function in scipy). 
 * Matthew: Coding E-step.
 * Taner: SVM-classification code and plot preparation.
-5. Upcoming Meeting: Jan 17, Wednesday 15:00.
+5. Jan 17, Wednesday: We argued misunderstanding on parameter dimensions. 
+* Emir: Combining the code w/ Ioannis
+* Ioannis: Combining the code w/ Emir
+* Hazal: Correct maximization code. And depending on the project status, do whatever needed. 
+* Matthew: Code optimization. 
+* Taner: Continue classification part. 

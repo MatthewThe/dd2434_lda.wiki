@@ -25,3 +25,5 @@ Check this [link](https://www.overleaf.com/13060754rqxwmtjsjjxs#/50111475/) for 
 * Hazal: Correct maximization code. And depending on the project status, do whatever needed. 
 * Matthew: Code optimization. 
 * Taner: Continue classification part. 
+6. Jan 18, Thursday: We had coding session. We merged the individual code parts and tried to make it work.
+7. Jan 19, Friday:
